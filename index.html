@@ -1,0 +1,46 @@
+<!-- PASSWORD SCREEN -->
+<div id="lockScreen">
+  <h2>Enter Password</h2>
+  <input type="password" id="passwordInput">
+  <button onclick="checkPassword()">Enter</button>
+  <p id="error"></p>
+</div>
+
+<!-- MAIN SITE -->
+<div id="site" class="hidden">
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Fresh Flowers</h1>
+    <p>A digital garden of feelings</p>
+  </section>
+
+  <!-- BOUQUET BUILDER -->
+  <section>
+    <h2>Build Your Bouquet</h2>
+    <div class="flower-row">
+      <div class="flower red" onclick="pickFlower('red')"></div>
+      <div class="flower blue" onclick="pickFlower('blue')"></div>
+      <div class="flower yellow" onclick="pickFlower('yellow')"></div>
+      <div class="flower green" onclick="pickFlower('green')"></div>
+      <div class="flower orange" onclick="pickFlower('orange')"></div>
+      <div class="flower purple" onclick="pickFlower('purple')"></div>
+      <div class="flower pink" onclick="pickFlower('pink')"></div>
+      <div class="flower white" onclick="pickFlower('white')"></div>
+    </div>
+    <div id="messageBox"></div>
+  </section>
+
+  <!-- FINAL ROSE -->
+  <section class="final">
+    <h2>The Final Rose</h2>
+    <div id="finalRose" onclick="revealFinalMessage()"></div>
+    <p id="finalMessage"></p>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
